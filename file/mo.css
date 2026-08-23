@@ -1,0 +1,97 @@
+body {
+    margin: 0;
+    background-color: #f5efe3;
+    color: #4b3a2f;
+    font-family: Arial;
+    text-align: center;
+}
+
+header,
+footer {
+    background-color: #dcc9ad;
+    padding: 20px;
+}
+
+main {
+    width: 90%;
+    max-width: 800px;
+    margin: 25px auto;
+}
+
+.main-image {
+    width: 100%;
+    max-height: 350px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.intro,
+.choice-box,
+.user-box,
+.recipe-box {
+    background-color: #fffaf2;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 12px;
+}
+
+select,
+input,
+textarea {
+    width: 80%;
+    padding: 10px;
+    margin: 10px;
+    border: 1px solid #aaa;
+    border-radius: 6px;
+}
+
+textarea {
+    height: 100px;
+}
+
+button {
+    background-color: #8b6f47;
+    color: white;
+    border: 0;
+    padding: 10px 20px;
+    margin: 8px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.recipe-option {
+    display: block;
+    width: 80%;
+    margin: 10px auto;
+}
+
+#nameError {
+    color: red;
+}
+
+.recipe-box {
+    text-align: right;
+}
+
+.recipe-box h2,
+.recipe-box h3 {
+    text-align: center;
+}
+
+#recipeTime {
+    text-align: center;
+    font-weight: bold;
+}
+
+.hidden {
+    display: none;
+}
+
+#recipes {
+    margin-top: 15px;
+}
+
+.supervisor {
+    text-align: center;
+    margin-top: 30px;
+}

@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>اطبخ بنفسك</title>
+
+    <link rel="stylesheet" href="mo.css">
+</head>
+
+<body>
+
+    <header>
+
+        <h1>🍳 اطبخ بنفسك</h1>
+
+        <p id="welcome">
+            تعلم الطبخ بالطريقة التي تناسب وقتك
+        </p>
+
+    </header>
+
+
+    <!-- الصفحة الرئيسية -->
+
+    <main id="homePage">
+
+        <img
+            class="main-image"
+            src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=1200&q=80"
+            alt="الطبخ في المطبخ">
+
+
+        <section class="intro">
+
+            <h2>أهلًا بك في موقع اطبخ بنفسك</h2>
+
+            <p>
+                أنا مصطفى نوافلة، عمري 18 سنة.
+                فكرة هذا الموقع هي مساعدة أي شخص، وخاصة الشباب،
+                على اختيار وجبة مناسبة حسب الوقت المتاح لديه.
+            </p>
+
+            <p>
+                اختر الوقت الذي تملكه وسنقترح عليك وجبات مناسبة له.
+            </p>
+
+        </section>
+
+
+        <section class="choice-box">
+
+            <h2>كم من الوقت لديك للطبخ؟</h2>
+
+            <select id="timeSelect">
+
+                <option value="">
+                    -- اختر الوقت --
+                </option>
+
+                <option value="10">
+                    10 دقائق
+                </option>
+
+                <option value="30">
+                    نصف ساعة
+                </option>
+
+                <option value="90">
+                    ساعة ونصف
+                </option>
+
+            </select>
+
+
+            <div id="recipes"></div>
+
+        </section>
+
+
+        <section class="user-box">
+
+            <h2>دعنا نتعرف على مستخدمنا المحترم</h2>
+
+            <input
+                type="text"
+                id="userName"
+                placeholder="اكتب اسمك">
+
+            <p id="nameError"></p>
+
+            <button id="startButton">
+                ابدأ الطبخ
+            </button>
+
+        </section>
+
+    </main>
+
+
+    <!-- صفحة الوصفة -->
+
+    <main id="recipePage" class="hidden">
+
+        <section class="recipe-box">
+
+            <h2 id="recipeTitle"></h2>
+
+            <p id="recipeTime"></p>
+
+
+            <h3>المكونات</h3>
+
+            <ul id="ingredients"></ul>
+
+
+            <h3>طريقة التحضير</h3>
+
+            <ol id="steps"></ol>
+
+
+            <hr>
+
+
+            <h3>شاركنا تجربتك</h3>
+
+            <p>
+                هذا الحقل اختياري، يمكنك إخبارنا عن تجربتك.
+            </p>
+
+            <textarea
+                id="experience"
+                placeholder="اكتب تجربتك هنا...">
+            </textarea>
+
+
+            <br>
+
+            <button id="backButton">
+                العودة لاختيار وجبة أخرى
+            </button>
+
+
+            <div class="supervisor">
+
+                <p>
+                    المشروع بإشراف الدكتورة حنين الزعبي
+                </p>
+
+                <p>
+                    قول يا قدير
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+
+        <p>
+            © 2026 اطبخ بنفسك - مصطفى نوافلة
+        </p>
+
+    </footer>
+
+
+    <script src="mo.js"></script>
+
+</body>
+
+</html>
